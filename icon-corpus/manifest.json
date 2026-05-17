@@ -1,0 +1,247 @@
+{
+  "Alacritty": {
+    "name": "Alacritty",
+    "source": "/usr/share/pixmaps/Alacritty.svg",
+    "bytes": 16763
+  },
+  "application-x-executable": {
+    "name": "application-x-executable",
+    "source": "/usr/share/icons/Adwaita/scalable/mimetypes/application-x-executable.svg",
+    "bytes": 8571
+  },
+  "applications-system-symbolic": {
+    "name": "applications-system-symbolic",
+    "source": "/usr/share/icons/Adwaita/symbolic/categories/applications-system-symbolic.svg",
+    "bytes": 4765
+  },
+  "audacity": {
+    "name": "audacity",
+    "source": "/usr/share/icons/hicolor/scalable/apps/audacity.svg",
+    "bytes": 8678
+  },
+  "blender": {
+    "name": "blender",
+    "source": "/usr/share/icons/hicolor/scalable/apps/blender.svg",
+    "bytes": 2976
+  },
+  "btop": {
+    "name": "btop",
+    "source": "/usr/share/icons/Papirus/48x48/apps/btop.svg",
+    "bytes": 1341
+  },
+  "chromium": {
+    "name": "chromium",
+    "source": "/usr/share/icons/Papirus/48x48/apps/chromium.svg",
+    "bytes": 1332
+  },
+  "cups": {
+    "name": "cups",
+    "source": "/usr/share/icons/Papirus/48x48/apps/cups.svg",
+    "bytes": 1615
+  },
+  "dialog-password": {
+    "name": "dialog-password",
+    "source": "/usr/share/icons/Papirus/48x48/status/dialog-password.svg",
+    "bytes": 1207
+  },
+  "discord": {
+    "name": "discord",
+    "source": "/usr/share/icons/Papirus/48x48/apps/discord.svg",
+    "bytes": 4620
+  },
+  "firefox": {
+    "name": "firefox",
+    "source": "/usr/share/icons/Papirus/48x48/apps/firefox.svg",
+    "bytes": 8440
+  },
+  "get-hot-new-stuff": {
+    "name": "get-hot-new-stuff",
+    "source": "/usr/share/icons/Papirus/24x24@2x/actions/get-hot-new-stuff.svg",
+    "bytes": 632
+  },
+  "gimp": {
+    "name": "gimp",
+    "source": "/usr/share/icons/Papirus/48x48/apps/gimp.svg",
+    "bytes": 9897
+  },
+  "godot": {
+    "name": "godot",
+    "source": "/usr/share/pixmaps/godot.svg",
+    "bytes": 800
+  },
+  "helix": {
+    "name": "helix",
+    "source": "/usr/share/icons/Papirus/48x48/apps/helix.svg",
+    "bytes": 5375
+  },
+  "hwloc": {
+    "name": "hwloc",
+    "source": "/usr/share/icons/Papirus/48x48/apps/hwloc.svg",
+    "bytes": 5531
+  },
+  "io.elementary.granite-7": {
+    "name": "io.elementary.granite-7",
+    "source": "/usr/share/icons/hicolor/48x48/apps/io.elementary.granite-7.svg",
+    "bytes": 11080
+  },
+  "io.github.seadve.Kooha": {
+    "name": "io.github.seadve.Kooha",
+    "source": "/usr/share/icons/hicolor/scalable/apps/io.github.seadve.Kooha.svg",
+    "bytes": 3593
+  },
+  "itch": {
+    "name": "itch",
+    "source": "/usr/share/icons/Papirus/48x48/apps/itch.svg",
+    "bytes": 1424
+  },
+  "kwalletmanager": {
+    "name": "kwalletmanager",
+    "source": "/usr/share/icons/Papirus/48x48/apps/kwalletmanager.svg",
+    "bytes": 1299
+  },
+  "map-globe": {
+    "name": "map-globe",
+    "source": "/usr/share/icons/Papirus/24x24@2x/actions/map-globe.svg",
+    "bytes": 1516
+  },
+  "mpv": {
+    "name": "mpv",
+    "source": "/usr/share/icons/hicolor/scalable/apps/mpv.svg",
+    "bytes": 6774
+  },
+  "multimedia-photo-viewer": {
+    "name": "multimedia-photo-viewer",
+    "source": "/usr/share/icons/Papirus/48x48/apps/multimedia-photo-viewer.svg",
+    "bytes": 1714
+  },
+  "network-wired": {
+    "name": "network-wired",
+    "source": "/usr/share/icons/Papirus/48x48/devices/network-wired.svg",
+    "bytes": 1123
+  },
+  "nvim": {
+    "name": "nvim",
+    "source": "/usr/share/icons/Papirus/48x48/apps/nvim.svg",
+    "bytes": 725
+  },
+  "nvtop": {
+    "name": "nvtop",
+    "source": "/usr/share/icons/hicolor/scalable/apps/nvtop.svg",
+    "bytes": 2924
+  },
+  "nwg-displays": {
+    "name": "nwg-displays",
+    "source": "/usr/share/pixmaps/nwg-displays.svg",
+    "bytes": 3317
+  },
+  "nwg-look": {
+    "name": "nwg-look",
+    "source": "/usr/share/pixmaps/nwg-look.svg",
+    "bytes": 10726
+  },
+  "openusd": {
+    "name": "openusd",
+    "source": "/usr/share/icons/hicolor/scalable/apps/openusd.svg",
+    "bytes": 560
+  },
+  "org.gnome.Nautilus": {
+    "name": "org.gnome.Nautilus",
+    "source": "/usr/share/icons/hicolor/scalable/apps/org.gnome.Nautilus.svg",
+    "bytes": 9431
+  },
+  "org.gnome.Snapshot": {
+    "name": "org.gnome.Snapshot",
+    "source": "/usr/share/icons/hicolor/scalable/apps/org.gnome.Snapshot.svg",
+    "bytes": 7483
+  },
+  "org.gnome.font-viewer": {
+    "name": "org.gnome.font-viewer",
+    "source": "/usr/share/icons/hicolor/scalable/apps/org.gnome.font-viewer.svg",
+    "bytes": 32974
+  },
+  "org.mozilla.Thunderbird": {
+    "name": "org.mozilla.Thunderbird",
+    "source": "/usr/share/icons/Papirus/48x48/apps/org.mozilla.Thunderbird.svg",
+    "bytes": 5148
+  },
+  "org.pulseaudio.pavucontrol": {
+    "name": "org.pulseaudio.pavucontrol",
+    "source": "/usr/share/icons/hicolor/scalable/apps/org.pulseaudio.pavucontrol.svg",
+    "bytes": 4564
+  },
+  "partitionmanager": {
+    "name": "partitionmanager",
+    "source": "/usr/share/icons/hicolor/scalable/apps/partitionmanager.svg",
+    "bytes": 9616
+  },
+  "pinentry": {
+    "name": "pinentry",
+    "source": "/usr/share/icons/Papirus/48x48/apps/pinentry.svg",
+    "bytes": 1207
+  },
+  "preferences-desktop-theme": {
+    "name": "preferences-desktop-theme",
+    "source": "/usr/share/icons/Papirus/48x48/apps/preferences-desktop-theme.svg",
+    "bytes": 1359
+  },
+  "preferences-system-windows": {
+    "name": "preferences-system-windows",
+    "source": "/usr/share/icons/Papirus/48x48/apps/preferences-system-windows.svg",
+    "bytes": 1153
+  },
+  "qalculate-qt": {
+    "name": "qalculate-qt",
+    "source": "/usr/share/icons/hicolor/scalable/apps/qalculate-qt.svg",
+    "bytes": 9314
+  },
+  "qv4l2": {
+    "name": "qv4l2",
+    "source": "/usr/share/icons/hicolor/scalable/apps/qv4l2.svg",
+    "bytes": 6312
+  },
+  "qvidcap": {
+    "name": "qvidcap",
+    "source": "/usr/share/icons/hicolor/scalable/apps/qvidcap.svg",
+    "bytes": 6318
+  },
+  "rofi": {
+    "name": "rofi",
+    "source": "/usr/share/icons/hicolor/scalable/apps/rofi.svg",
+    "bytes": 11092
+  },
+  "spotify": {
+    "name": "spotify",
+    "source": "/usr/share/icons/Papirus/48x48/apps/spotify.svg",
+    "bytes": 1256
+  },
+  "steam": {
+    "name": "steam",
+    "source": "/usr/share/icons/Papirus/48x48/apps/steam.svg",
+    "bytes": 2056
+  },
+  "steam_icon_440": {
+    "name": "steam_icon_440",
+    "source": "/usr/share/icons/Papirus/48x48/apps/steam_icon_440.svg",
+    "bytes": 1520
+  },
+  "teams": {
+    "name": "teams",
+    "source": "/usr/share/icons/Papirus/48x48/apps/teams.svg",
+    "bytes": 2643
+  },
+  "utilities-terminal": {
+    "name": "utilities-terminal",
+    "source": "/usr/share/icons/Papirus/48x48/apps/utilities-terminal.svg",
+    "bytes": 1487
+  },
+  "ventoy": {
+    "name": "ventoy",
+    "source": "/usr/share/icons/Papirus/48x48/apps/ventoy.svg",
+    "bytes": 4376
+  },
+  "vieb": {
+    "name": "vieb",
+    "source": "/usr/share/icons/Papirus/48x48/apps/vieb.svg",
+    "bytes": 2378
+  }
+}

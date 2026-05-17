@@ -1,0 +1,133 @@
+[
+  {
+    "name": "audacity",
+    "path": "/home/mxaddict/Projects/mxaddict/vello_svg/icon-corpus/svgs/audacity.svg",
+    "features": {
+      "groups": 7,
+      "paths": 6,
+      "images": 0,
+      "text_nodes": 0,
+      "clip_path_single_child": 0,
+      "clip_path_multi_child": 0,
+      "clip_path_with_nested_groups": 0,
+      "masks": 0,
+      "filters": 2,
+      "patterns": 0,
+      "non_default_opacity": 0,
+      "non_normal_blend": 0,
+      "group_transform_with_complex_clip": 0
+    },
+    "likely_fail": true,
+    "fail_reasons": [
+      "filter"
+    ]
+  },
+  {
+    "name": "org.gnome.Snapshot",
+    "path": "/home/mxaddict/Projects/mxaddict/vello_svg/icon-corpus/svgs/org.gnome.Snapshot.svg",
+    "features": {
+      "groups": 13,
+      "paths": 32,
+      "images": 0,
+      "text_nodes": 0,
+      "clip_path_single_child": 4,
+      "clip_path_multi_child": 0,
+      "clip_path_with_nested_groups": 0,
+      "masks": 4,
+      "filters": 4,
+      "patterns": 0,
+      "non_default_opacity": 0,
+      "non_normal_blend": 0,
+      "group_transform_with_complex_clip": 0
+    },
+    "likely_fail": true,
+    "fail_reasons": [
+      "mask",
+      "filter"
+    ]
+  },
+  {
+    "name": "mpv",
+    "path": "/home/mxaddict/Projects/mxaddict/vello_svg/icon-corpus/svgs/mpv.svg",
+    "features": {
+      "groups": 2,
+      "paths": 5,
+      "images": 0,
+      "text_nodes": 0,
+      "clip_path_single_child": 0,
+      "clip_path_multi_child": 0,
+      "clip_path_with_nested_groups": 0,
+      "masks": 0,
+      "filters": 0,
+      "patterns": 0,
+      "non_default_opacity": 0,
+      "non_normal_blend": 0,
+      "group_transform_with_complex_clip": 0
+    },
+    "likely_fail": false,
+    "fail_reasons": []
+  },
+  {
+    "name": "openusd",
+    "path": "/home/mxaddict/Projects/mxaddict/vello_svg/icon-corpus/svgs/openusd.svg",
+    "features": {
+      "groups": 1,
+      "paths": 4,
+      "images": 0,
+      "text_nodes": 0,
+      "clip_path_single_child": 0,
+      "clip_path_multi_child": 0,
+      "clip_path_with_nested_groups": 0,
+      "masks": 0,
+      "filters": 0,
+      "patterns": 0,
+      "non_default_opacity": 0,
+      "non_normal_blend": 0,
+      "group_transform_with_complex_clip": 0
+    },
+    "likely_fail": false,
+    "fail_reasons": []
+  },
+  {
+    "name": "qv4l2",
+    "path": "/home/mxaddict/Projects/mxaddict/vello_svg/icon-corpus/svgs/qv4l2.svg",
+    "features": {
+      "groups": 3,
+      "paths": 5,
+      "images": 0,
+      "text_nodes": 0,
+      "clip_path_single_child": 0,
+      "clip_path_multi_child": 0,
+      "clip_path_with_nested_groups": 0,
+      "masks": 0,
+      "filters": 0,
+      "patterns": 0,
+      "non_default_opacity": 0,
+      "non_normal_blend": 0,
+      "group_transform_with_complex_clip": 0
+    },
+    "likely_fail": false,
+    "fail_reasons": []
+  },
+  {
+    "name": "qvidcap",
+    "path": "/home/mxaddict/Projects/mxaddict/vello_svg/icon-corpus/svgs/qvidcap.svg",
+    "features": {
+      "groups": 3,
+      "paths": 5,
+      "images": 0,
+      "text_nodes": 0,
+      "clip_path_single_child": 0,
+      "clip_path_multi_child": 0,
+      "clip_path_with_nested_groups": 0,
+      "masks": 0,
+      "filters": 0,
+      "patterns": 0,
+      "non_default_opacity": 0,
+      "non_normal_blend": 0,
+      "group_transform_with_complex_clip": 0
+    },
+    "likely_fail": false,
+    "fail_reasons": []
+  }
+]

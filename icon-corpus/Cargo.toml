@@ -1,0 +1,46 @@
+[package]
+name = "icon-corpus"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[[bin]]
+name = "build-corpus"
+path = "src/build_corpus.rs"
+
+[[bin]]
+name = "analyse-corpus"
+path = "src/analyse_corpus.rs"
+
+[[bin]]
+name = "diff-corpus"
+path = "src/diff_corpus.rs"
+
+[[bin]]
+name = "bisect-svg"
+path = "src/bisect_svg.rs"
+
+[[bin]]
+name = "probe"
+path = "src/probe.rs"
+
+[dependencies]
+anyhow = "1"
+freedesktop-icons = "0.4"
+usvg = "0.46"
+walkdir = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# diff-corpus only
+vello = { workspace = true, features = ["wgpu"] }
+vello_svg = { path = ".." }
+wgpu = { version = "27", default-features = true }
+resvg = "0.46"
+tiny-skia = "0.11"
+pollster = "0.4"
+futures-intrusive = "0.5"
+png = "0.17"
+
+[lints]
+workspace = true

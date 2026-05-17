@@ -1,0 +1,58 @@
+[
+  {
+    "name": "audacity",
+    "mean_abs_diff": 14.416288375854492,
+    "vello_transparent_frac": 0.5035209655761719,
+    "resvg_transparent_frac": 0.5044708251953125,
+    "vello_failure": null
+  },
+  {
+    "name": "qv4l2-path-transform",
+    "mean_abs_diff": 12.685042142868042,
+    "vello_transparent_frac": 0.6751337051391602,
+    "resvg_transparent_frac": 0.6751871109008789,
+    "vello_failure": null
+  },
+  {
+    "name": "qv4l2-gradient-only",
+    "mean_abs_diff": 5.4666242599487305,
+    "vello_transparent_frac": 0.34592628479003906,
+    "resvg_transparent_frac": 0.34583377838134766,
+    "vello_failure": null
+  },
+  {
+    "name": "qv4l2",
+    "mean_abs_diff": 5.433568000793457,
+    "vello_transparent_frac": 0.3347797393798828,
+    "resvg_transparent_frac": 0.33411312103271484,
+    "vello_failure": null
+  },
+  {
+    "name": "qvidcap",
+    "mean_abs_diff": 5.433568000793457,
+    "vello_transparent_frac": 0.3347797393798828,
+    "resvg_transparent_frac": 0.33411312103271484,
+    "vello_failure": null
+  },
+  {
+    "name": "org.gnome.Snapshot",
+    "mean_abs_diff": 3.220888137817383,
+    "vello_transparent_frac": 0.29250144958496094,
+    "resvg_transparent_frac": 0.2920980453491211,
+    "vello_failure": null
+  },
+  {
+    "name": "openusd",
+    "mean_abs_diff": 0.5934665203094482,
+    "vello_transparent_frac": 0.5466365814208984,
+    "resvg_transparent_frac": 0.5471153259277344,
+    "vello_failure": null
+  },
+  {
+    "name": "mpv",
+    "mean_abs_diff": 0.3437371253967285,
+    "vello_transparent_frac": 0.3999519348144531,
+    "resvg_transparent_frac": 0.39963245391845703,
+    "vello_failure": null
+  }
+]
